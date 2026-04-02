@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Royale • Château Suites</title>
+  <meta name="description" content="Stay the night in one of our exquisite Château Suites. Wake to the gardens of Maison Royale in Paris." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('stay_hero_bg.png') center/cover no-repeat;
+    }
+    .page-hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8,8,6,0.55) 0%, rgba(8,8,6,0.78) 100%);
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      padding: 0 2rem;
+    }
+    .page-hero h1 { line-height: 1.05; }
+    .page-hero .paragraph {
+      margin: 1.5rem auto 0;
+      max-width: 520px;
+      text-align: center;
+      color: #f5f4ed;
+      font-weight: 500;
+      text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+    }
+
+    /* ── Suite Detail Block ── */
+    .suite-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      align-items: stretch;
+      min-height: 580px;
+    }
+    .suite-block.reverse { direction: rtl; }
+    .suite-block.reverse > * { direction: ltr; }
+    .suite-image {
+      position: relative;
+      overflow: hidden;
+    }
+    .suite-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.8s ease;
+    }
+    .suite-block:hover .suite-image img { transform: scale(1.04); }
+    .suite-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(8,8,6,0.2);
+    }
+    .suite-info {
+      background: var(--bg-mid);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 5rem 4rem;
+      border: 1px solid var(--border-gold);
+    }
+    .suite-number {
+      font-family: var(--font-serif);
+      font-size: 5rem;
+      color: rgba(201,169,110,0.12);
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: -1rem;
+    }
+    .suite-info h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem,3.5vw, 2.8rem);
+      font-weight: 400;
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+    }
+    .suite-info .paragraph { margin-bottom: 1rem; }
+    .suite-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .suite-feature {
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--primary-color);
+      border: 1px solid var(--border-gold);
+      padding: 0.4rem 0.9rem;
+    }
+
+    /* ── Booking CTA ── */
+    .booking-cta {
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.72),rgba(0,0,0,0.72)), url('suite_garden_1773305752058.png') center/cover fixed;
+    }
+    .booking-cta .title { margin-bottom: 1rem; }
+
+    @media (max-width: 992px) {
+      .suite-block, .suite-block.reverse { grid-template-columns: 1fr; direction: ltr; }
+      .suite-image { min-height: 320px; }
+      .suite-info { padding: 3rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="entrance-anim">
+    <div id="entrance-content">
+      <div id="entrance-glow"></div>
+      <img id="entrance-logo" src="logo.svg" alt="Maison Royale" />
+    </div>
+  </div>
+
+  <div id="page">
+
+    <header id="header">
+      <nav class="container">
+        <div class="navbar">
+          <a href="index.html" class="nav-logo"><img src="logo.svg" alt="Maison Royale" /></a>
+          <a id="openNav" class="menu-toggle">
+            <div class="hamburger-icon">
+              <span class="line line-1"></span><span class="line line-2"></span><span class="line line-3"></span>
+            </div>
+          </a>
+          <div id="myNav" class="overlay">
+            <div class="overlay-content">
+              <ul id="menu-main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="overlay-info">
+              <img src="logo.svg" alt="Maison Royale" class="logo" />
+              <div class="contact-info">
+                <address>
+                  <span>12 Rue du Château</span><br />
+                  <span>75008 Paris, France</span><br /><br />
+                  <a href="tel:+33140200500">+33 1 40 200 500</a><br />
+                  <a href="mailto:reservations@maisonroyale.fr">reservations@maisonroyale.fr</a>
+                </address>
+                <div class="social-media-icons">
+                  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                  <a href="mailto:reservations@maisonroyale.fr" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <h1>
+          <span class="hero_title g-fadein">Château</span>
+          <span class="hero-outline g-fadein">Suites.</span>
+        </h1>
+        <p class="paragraph g-fadein">
+          Stay the night in our exquisite suites overlooking the estate gardens. Wake to birdsong and the scent of morning dew on the terrace.
+        </p>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="horizontal-scroll">
+      <h2 class="outline-title horizontal-title no-reverse" aria-hidden="true">
+        <span class="marquee-text">Maison Royale <span class="marquee-dot">◆</span> Château Suites <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span> Fine Hospitality <span class="marquee-dot">◆</span>&nbsp;</span>
+      </h2>
+      <h2 class="outline-title horizontal-title reverse" aria-hidden="true">
+        <span class="marquee-text">Maison Royale <span class="marquee-dot">◆</span> Château Suites <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span> Fine Hospitality <span class="marquee-dot">◆</span>&nbsp;</span>
+      </h2>
+    </section>
+
+    <!-- SUITE 1 — THE TOWER SUITE -->
+    <section class="suite-block g-fadein">
+      <div class="suite-image">
+        <img src="suite_tower_1773305723011.png" alt="The Tower Suite" />
+      </div>
+      <div class="suite-info">
+        <span class="suite-number">01</span>
+        <span class="pre-title">Premier Suite</span>
+        <h2>The Tower Suite</h2>
+        <p class="paragraph">
+          Perched at the highest point of the château, The Tower Suite offers sweeping views over the rooftops of the 8th arrondissement and the Eiffel Tower beyond. Stone spiral staircase, vaulted ceiling, bespoke furniture in aged oak and linen.
+        </p>
+        <p class="paragraph" style="margin-top:0.8rem;">
+          A suite designed for those who seek height — both in comfort and in culinary experience. Breakfast service is included, delivered to your chamber each morning.
+        </p>
+        <div class="suite-features">
+          <span class="suite-feature">Eiffel Tower View</span>
+          <span class="suite-feature">King Size</span>
+          <span class="suite-feature">Claw-foot Bath</span>
+          <span class="suite-feature">Butler Service</span>
+          <span class="suite-feature">Breakfast Included</span>
+        </div>
+        <a href="contact.html" class="btn" style="align-self:flex-start;">Enquire about this suite</a>
+      </div>
+    </section>
+
+    <!-- SUITE 2 — THE GARDEN SUITE -->
+    <section class="suite-block reverse g-fadein" data-delay="0.1">
+      <div class="suite-image">
+        <img src="suite_garden_1773305752058.png" alt="The Garden Suite" />
+      </div>
+      <div class="suite-info">
+        <span class="suite-number">02</span>
+        <span class="pre-title">Garden-Level Suite</span>
+        <h2>The Garden Suite</h2>
+        <p class="paragraph">
+          Step directly onto the private walled garden terrace from The Garden Suite — a ground-floor sanctuary of calm and luxury. French doors open to the scent of lavender and roses. Wide-plank oak floors, soft linens, a rainfall shower and a deep soaking tub await.
+        </p>
+        <p class="paragraph" style="margin-top:0.8rem;">
+          Perfect for those who wish to linger over morning coffee in the garden before a long day of Parisian discovery.
+        </p>
+        <div class="suite-features">
+          <span class="suite-feature">Private Terrace</span>
+          <span class="suite-feature">Garden Access</span>
+          <span class="suite-feature">Rain Shower</span>
+          <span class="suite-feature">Soaking Tub</span>
+          <span class="suite-feature">Breakfast Included</span>
+        </div>
+        <a href="contact.html" class="btn" style="align-self:flex-start;">Enquire about this suite</a>
+      </div>
+    </section>
+
+    <!-- BOOKING CTA -->
+    <section class="booking-cta spacing parallax-container g-fadein">
+      <div class="container parallax-content">
+        <span class="pre-title">Your Stay Awaits</span>
+        <h2 class="title">An experience beyond the plate</h2>
+        <p class="paragraph">
+          Combine your dining experience with one of our suites for the ultimate Maison Royale night. Packages available on request — inclusive of dinner, breakfast and private château tour.
+        </p>
+        <a href="contact.html" class="btn" style="margin-top:2rem;">Request a suite</a>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section spacing g-fadein">
+      <div class="container newsletter">
+        <div class="newsletter-content">
+          <span class="pre-title">Stay Connected</span>
+          <h2 class="title">Newsletter</h2>
+          <p class="paragraph" style="margin-top:1rem;">Seasonal menus, private events, and behind-the-scenes glimpses — delivered elegantly to your inbox.</p>
+        </div>
+        <div class="newsletter-form-wrapper">
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="text" placeholder="Your name" name="name" required />
+            <input type="email" placeholder="Your email address" name="email" required />
+            <button type="submit" class="btn">SEND</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="g-fadein">
+      <div class="footer-top">
+        <div class="container">
+          <div class="footer-middle">
+            <div class="footer-nav">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+              <div class="awards-row" style="margin-top:2rem;">
+                <div class="award-badge">★ ★<br>Michelin</div>
+                <div class="award-badge">⬥<br>Gault&amp;Millau</div>
+              </div>
+            </div>
+            <div class="footer-logo-center">
+              <a href="index.html"><img src="logo.svg" alt="Maison Royale" /></a>
+              <div class="social-media-icons" style="justify-content:center;margin-top:1.5rem;">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:reservations@maisonroyale.fr" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+            <div class="footer-contact">
+              <h4>Contact</h4>
+              <address>
+                Maison Royale<br/>12 Rue du Château<br/>75008 Paris, France<br/><br/>
+                <a href="tel:+33140200500">+33 1 40 200 500</a><br/>
+                <a href="mailto:reservations@maisonroyale.fr">reservations@maisonroyale.fr</a>
+              </address>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="copyright">© 2026 Maison Royale · All rights reserved</p>
+          <div class="privacy-links"><a href="#">Cookies</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <button class="scroll-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

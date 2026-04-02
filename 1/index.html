@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Royale • Fine Dining in a French Château</title>
+  <meta name="description" content="Maison Royale — an exceptional fine dining experience nestled within the grandeur of a historic French château. Two Michelin stars of culinary artistry." />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       ENTRANCE ANIMATION
+  ══════════════════════════════════════════ -->
+  <div id="entrance-anim">
+    <div id="entrance-content">
+      <div id="entrance-glow"></div>
+      <img id="entrance-logo" src="logo.svg" alt="Maison Royale" />
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       PAGE WRAPPER
+  ══════════════════════════════════════════ -->
+  <div id="page">
+
+    <!-- ── HEADER ────────────────────────────── -->
+    <header id="header">
+      <nav class="container">
+        <div class="navbar">
+          <!-- Logo -->
+          <a href="index.html" class="nav-logo" aria-label="Maison Royale — Home">
+            <img src="logo.svg" alt="Maison Royale" />
+          </a>
+
+          <!-- Hamburger Toggle -->
+          <a id="openNav" aria-label="Open navigation menu" class="menu-toggle">
+            <div class="hamburger-icon">
+              <span class="line line-1"></span>
+              <span class="line line-2"></span>
+              <span class="line line-3"></span>
+            </div>
+          </a>
+
+          <!-- Fullscreen Overlay Nav -->
+          <div id="myNav" class="overlay">
+            <!-- Left: Nav Links -->
+            <div class="overlay-content">
+              <ul id="menu-main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <!-- Right: Info Panel -->
+            <div class="overlay-info">
+              <img src="logo.svg" alt="Maison Royale" class="logo" />
+              <div class="contact-info">
+                <address itemscope itemtype="https://schema.org/Restaurant">
+                  <span itemprop="streetAddress">12 Rue du Château</span><br />
+                  <span itemprop="postalCode">75008</span>
+                  <span itemprop="addressLocality">Paris</span><br />
+                  <span itemprop="addressCountry">France</span><br /><br />
+                  <a href="tel:+33140200500" itemprop="telephone">+33 1 40 200 500</a><br />
+                  <a href="mailto:reservations@maisonroyale.fr" itemprop="email">reservations@maisonroyale.fr</a>
+                </address>
+                <div class="social-media-icons">
+                  <a href="#" class="social-icon" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                  <a href="#" class="social-icon" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                  </a>
+                  <a href="mailto:reservations@maisonroyale.fr" class="social-icon" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ── HERO ───────────────────────────────── -->
+    <section class="hero-section">
+      <div class="hero-image-container"></div>
+      <div class="container hero-content-container">
+        <h1>
+          <span class="hero_title" style="opacity:0;">Maison</span>
+          <span class="hero-outline" style="opacity:0;">Royale.</span>
+        </h1>
+        <p class="paragraph" style="opacity:0;">
+          Two Michelin-starred Chef Laurent Beaumont invites you into a world of culinary splendour within the timeless walls of a grand French château.
+        </p>
+        <div class="michelin-icons g-fadein" data-delay="0">
+          <!-- Inline Michelin star SVG badges -->
+          <svg class="michelin-star" viewBox="0 0 60 80" xmlns="http://www.w3.org/2000/svg">
+            <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" font-size="44" style="fill:#c9a96e;">★</text>
+            <text x="50%" y="85%" dominant-baseline="middle" text-anchor="middle" font-size="9" font-family="Montserrat,sans-serif" letter-spacing="1" style="fill:#c9a96e;font-weight:500;">MICHELIN</text>
+          </svg>
+          <svg class="michelin-star" viewBox="0 0 60 80" xmlns="http://www.w3.org/2000/svg">
+            <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" font-size="44" style="fill:#c9a96e;">★</text>
+            <text x="50%" y="85%" dominant-baseline="middle" text-anchor="middle" font-size="9" font-family="Montserrat,sans-serif" letter-spacing="1" style="fill:#c9a96e;font-weight:500;">MICHELIN</text>
+          </svg>
+        </div>
+      </div>
+      <!-- Scroll indicator -->
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ── MARQUEE #1 ──────────────────────────── -->
+    <section class="horizontal-scroll">
+      <h2 class="outline-title horizontal-title no-reverse" aria-hidden="true">
+        <span class="marquee-text">
+          Maison Royale <span class="marquee-dot">◆</span> Fine Dining <span class="marquee-dot">◆</span> Laurent Beaumont <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span>&nbsp;
+        </span>
+      </h2>
+      <h2 class="outline-title horizontal-title reverse" aria-hidden="true">
+        <span class="marquee-text">
+          Maison Royale <span class="marquee-dot">◆</span> Fine Dining <span class="marquee-dot">◆</span> Laurent Beaumont <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span>&nbsp;
+        </span>
+      </h2>
+    </section>
+
+    <!-- ── ABOUT ──────────────────────────────── -->
+    <section id="gem" class="container spacing">
+      <div class="about-section">
+        <!-- Text left -->
+        <div class="about-text">
+          <span class="pre-title g-fadein" data-delay="0">Our Story</span>
+          <h2 class="title g-fadein" data-delay="0.1">
+            Where cultural heritage meets culinary excellence
+          </h2>
+          <p class="paragraph g-fadein" data-delay="0.2">
+            At Maison Royale, Chef Laurent Beaumont weaves together the bold spice traditions of Provence, the precision of classic French technique, and the finest seasonal produce from across France. Each dish is a dialogue between tradition and imagination — familiar yet extraordinary, refined yet deeply human.
+          </p>
+          <p class="paragraph g-fadein" style="margin-top:1rem;" data-delay="0.3">
+            Housed in a 17th-century château on the banks of the Seine, every corner of Maison Royale tells a story of artisanship, passion, and heritage.
+          </p>
+          <a href="about.html" class="btn g-fadein" style="margin-top:2rem;" data-delay="0.4">Discover our story</a>
+        </div>
+        <!-- Images right -->
+        <div class="about-images">
+          <img src="about_entrance_1773305633235.png" alt="Maison Royale entrance" class="about-image g-fadein image-1" data-delay="0.2" />
+          <img src="about_wine_cellar_1773305651285.png" alt="Wine cellar" class="about-image g-fadein image-2" data-delay="0.3" />
+          <img src="about_interior_1773305604069.png" alt="Restaurant interior" class="about-image g-fadein image-3" data-delay="0.4" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PARALLAX CTA ───────────────────────── -->
+    <section id="private_dinning" class="spacing parallax-container">
+      <div class="container parallax-content">
+        <span class="pre-title g-fadein">The Journey</span>
+        <h2 class="title g-fadein" data-delay="0.1">
+          Around the world, one plate at a time
+        </h2>
+        <p class="paragraph g-fadein" data-delay="0.2">
+          Our seven-course tasting menu traces the story of Laurent's culinary journey — from the lavender fields of Provence to the spice markets of Marrakech, crowned with the warmth of a Parisian soirée.
+        </p>
+        <a href="menu.html" class="btn g-fadein" data-delay="0.3" aria-label="View our menu" style="margin-top:2rem;">
+          View our menu
+        </a>
+      </div>
+    </section>
+
+    <!-- ── FEATURED MENU ──────────────────────── -->
+    <section class="spacing container featured-menu">
+      <div class="featured-menu-list">
+        <span class="pre-title g-fadein">Signature Dishes</span>
+
+        <!-- Dish 1 — no image yet (just listing) -->
+        <div class="featured-menu-item g-fadein" tabindex="0">
+          <div class="featured-menu-content">
+            <p class="featured-menu-pre-title"></p>
+            <h3 class="featured-menu-title">Foie Gras</h3>
+          </div>
+          <div class="featured-menu-arrow">→</div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="featured-menu-item g-fadein" tabindex="0">
+          <div class="featured-menu-content">
+            <p class="featured-menu-pre-title"></p>
+            <h3 class="featured-menu-title">Turbot</h3>
+          </div>
+          <div class="featured-menu-arrow">→</div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="featured-menu-item g-fadein" tabindex="0">
+          <div class="featured-menu-content">
+            <p class="featured-menu-pre-title"></p>
+            <h3 class="featured-menu-title">Truffled Risotto</h3>
+          </div>
+          <div class="featured-menu-arrow">→</div>
+        </div>
+
+        <!-- Dish 4 — with image -->
+        <div class="featured-menu-item g-fadein" tabindex="0"
+             data-img="dish_caviar_1773305682130.png">
+          <img class="featured-menu-image" src="dish_caviar_1773305682130.png" alt="Caviar 30g" />
+          <div class="featured-menu-content">
+            <p class="featured-menu-pre-title">Luxurious start</p>
+            <h3 class="featured-menu-title">
+              Caviar 30 Grams
+              <span>95</span>
+            </h3>
+          </div>
+          <div class="featured-menu-arrow">→</div>
+        </div>
+
+        <!-- Dish 5 — with image -->
+        <div class="featured-menu-item g-fadein" tabindex="0"
+             data-img="dish_rendang_1773305707950.png">
+          <img class="featured-menu-image" src="dish_rendang_1773305707950.png" alt="Wagyu Cheek" />
+          <div class="featured-menu-content">
+            <p class="featured-menu-pre-title">Chef's signature</p>
+            <h3 class="featured-menu-title">
+              Wagyu Cheek
+              <span>68</span>
+            </h3>
+          </div>
+          <div class="featured-menu-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- Right: background image container -->
+      <div class="featured-image-container g-fadein" style="background-image: linear-gradient(rgba(8,8,6,0.4),rgba(8,8,6,0.4)), url('menu_bg_1773305786486.png'); background-size:cover; background-position:center;">
+      </div>
+    </section>
+
+    <!-- ── STAY ───────────────────────────────── -->
+    <section id="stay" class="spacing">
+      <div class="container">
+        <div class="slider-header">
+          <span class="pre-title g-fadein">Château Suites</span>
+          <h2 class="title g-fadein" data-delay="0.1">
+            Stay the night in our exquisite château suites overlooking the estate gardens
+          </h2>
+          <a href="#contact" class="btn g-fadein" style="margin-top:1.5rem;" data-delay="0.2" aria-label="Book our suites">
+            Book a suite
+          </a>
+        </div>
+        <div class="slider-content">
+          <!-- Suite 1 -->
+          <a href="stay.html" class="slide g-fadein" data-delay="0.1" aria-label="The Tower Suite">
+            <div class="slide-bg" style="background-image:url('suite_tower_1773305723011.png'); background-size:cover; background-position:center;"></div>
+            <div class="slide-content">
+              <h3 class="slide-title">The Tower Suite</h3>
+              <span class="btn">Read more</span>
+            </div>
+          </a>
+          <!-- Suite 2 -->
+          <a href="stay.html" class="slide g-fadein" data-delay="0.2" aria-label="The Garden Suite">
+            <div class="slide-bg" style="background-image:url('suite_garden_1773305752058.png'); background-size:cover; background-position:center;"></div>
+            <div class="slide-content">
+              <h3 class="slide-title">The Garden Suite</h3>
+              <span class="btn">Read more</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MARQUEE #2 ──────────────────────────── -->
+    <section class="horizontal-scroll">
+      <h2 class="outline-title horizontal-title no-reverse" aria-hidden="true">
+        <span class="marquee-text">
+          Maison Royale <span class="marquee-dot">◆</span> Fine Dining <span class="marquee-dot">◆</span> Laurent Beaumont <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span>&nbsp;
+        </span>
+      </h2>
+      <h2 class="outline-title horizontal-title reverse" aria-hidden="true">
+        <span class="marquee-text">
+          Maison Royale <span class="marquee-dot">◆</span> Fine Dining <span class="marquee-dot">◆</span> Laurent Beaumont <span class="marquee-dot">◆</span> Paris <span class="marquee-dot">◆</span>&nbsp;
+        </span>
+      </h2>
+    </section>
+
+    <!-- ── NEWSLETTER ──────────────────────────── -->
+    <section class="newsletter-section spacing g-fadein">
+      <div class="container newsletter">
+        <div class="newsletter-content">
+          <span class="pre-title">Stay Connected</span>
+          <h2 class="title">Newsletter</h2>
+          <p class="paragraph" style="margin-top:1rem;">
+            Seasonal menus, private events, and behind-the-scenes glimpses from our kitchen — delivered elegantly to your inbox.
+          </p>
+        </div>
+        <div class="newsletter-form-wrapper">
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="text" placeholder="Your name" name="name" required autocomplete="name" />
+            <input type="email" placeholder="Your email address" name="email" required autocomplete="email" />
+            <button type="submit" class="btn">SEND</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ──────────────────────────────── -->
+    <footer id="contact" class="g-fadein">
+      <div class="footer-top">
+        <!-- Instagram Section -->
+        <div class="container">
+          <h2 class="footer-instagram-title">Follow us on Instagram</h2>
+          <div class="instagram-grid">
+            <div class="instagram-item">
+              <img src="about_interior_1773305604069.png" alt="Instagram post — interior" loading="lazy" />
+              <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+              <img src="dish_caviar_1773305682130.png" alt="Instagram post — caviar" loading="lazy" />
+              <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+              <img src="dish_rendang_1773305707950.png" alt="Instagram post — wagyu" loading="lazy" />
+              <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Middle Grid -->
+        <div class="container">
+          <div class="footer-middle">
+            <!-- Left: Navigation -->
+            <div class="footer-nav">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+              <div class="awards-row" style="margin-top:2rem;">
+                <div class="award-badge">★ ★<br>Michelin</div>
+                <div class="award-badge">⬥<br>Gault&amp;Millau</div>
+              </div>
+            </div>
+
+            <!-- Center: Logo + Socials -->
+            <div class="footer-logo-center">
+              <a href="index.html" aria-label="Maison Royale">
+                <img src="logo.svg" alt="Maison Royale" />
+              </a>
+              <div class="social-media-icons" style="justify-content:center; margin-top:1.5rem;">
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:reservations@maisonroyale.fr" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+
+            <!-- Right: Contact -->
+            <div class="footer-contact">
+              <h4>Contact</h4>
+              <address itemscope itemtype="https://schema.org/Restaurant">
+                <span itemprop="name">Maison Royale</span><br />
+                <span itemprop="streetAddress">12 Rue du Château</span><br />
+                <span itemprop="postalCode">75008</span>
+                <span itemprop="addressLocality">Paris</span><br />
+                <span itemprop="addressCountry">France</span><br /><br />
+                <a href="tel:+33140200500" itemprop="telephone">+33 1 40 200 500</a><br />
+                <a href="mailto:reservations@maisonroyale.fr" itemprop="email">reservations@maisonroyale.fr</a>
+              </address>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="copyright">
+            © 2026 Maison Royale · All rights reserved ·
+            <a href="#" target="_blank" rel="noopener noreferrer">Website by James Onodjae</a>
+          </p>
+          <div class="privacy-links">
+            <a href="#">Cookies</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- #page -->
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ══════════════════════════════════════════
+       SCRIPTS
+  ══════════════════════════════════════════ -->
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis smooth scroll -->
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <!-- Main JS -->
+  <script src="main.js"></script>
+</body>
+</html>
